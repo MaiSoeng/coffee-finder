@@ -1,0 +1,12 @@
+{
+  "name": "coffee-finder",
+  "version": "1.0.0",
+  "description": "Find coffee shops by ZIP code",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3001"
+  },
+  "keywords": ["coffee", "finder", "zip-code"],
+  "author": "",
+  "license": "MIT"
+}
